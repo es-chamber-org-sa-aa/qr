@@ -1,0 +1,304 @@
+{
+  "data": {
+    "crInformation": {
+      "isRestricted": false,
+      "crNationalNumber": "7011041758",
+      "crNumber": "4030176706",
+      "encryptedCrNumber": "TlNQdWRQNXE0SjlhUkRuQ3lvbUN1QT09",
+      "ownerNameAr": null,
+      "ownerNameEn": null,
+      "ownerIdentifierNumber": null,
+      "ownerIdentifierTypeNameAr": null,
+      "ownerIdentifierTypeNameEn": null,
+      "versionNo": 7,
+      "entityFullNameAr": "شركة وارد المتحدة المحدودة",
+      "entityFullNameEn": "warid almutahida Company Ltd.",
+      "capital": 500000,
+      "companyDuration": 0,
+      "isMain": true,
+      "mainCRNationalNumber": null,
+      "mainCRNumber": null,
+      "isLicenseBased": false,
+      "inLiquidationProcess": false,
+      "hasEcommerce": false,
+      "isListed": false,
+      "entityNameLang": {
+        "entityNameLangID": 1,
+        "entityNameLangDescAr": "اللغة العربية",
+        "entityNameLangDescEn": "Arabic Language"
+      },
+      "entityType": {
+        "entityTypeID": 1,
+        "entityTypeDescAr": "شركة",
+        "entityTypeDescEn": "Company"
+      },
+      "capitalCurrency": {
+        "capitalCurrencyID": 1,
+        "capitalCurrencyDescAr": "ريال سعودي",
+        "capitalCurrencyDescEn": "Saudi Riyal"
+      },
+      "companyForm": {
+        "companyFormID": 1,
+        "companyFormDescriptionAr": "ذات مسؤولية محدودة",
+        "companyFormDescriptionEn": "Limited liability company"
+      },
+      "companyCharacterList": [
+        {
+          "companyCharacterID": 1,
+          "companyCharacterDescriptionAr": "شخص واحد",
+          "companyCharacterDescriptionEn": "One person"
+        }
+      ],
+      "partnersNationality": {
+        "partnersNationalityID": 1,
+        "partnersNationalityDescAr": "سعودية",
+        "partnersNationalityDescEn": "Saudi"
+      },
+      "lastModificationDate": {
+        "lastModificationDateGregorian": "2026-10-25",
+        "lastModificationDateHijri": "14-05-1448"
+      },
+      "crIssueDate": {
+        "crIssueDateGregorian": "2008-02-27",
+        "crIssueDateHijri": "20-02-1429"
+      },
+      "crConfirmDate": {
+        "crConfirmDateGregorian": "2027-07-24",
+        "crConfirmDateHijri": "20-02-1449"
+      },
+      "crStatus": {
+        "crStatusID": 1,
+        "crStatusDescAr": "نشط",
+        "crStatusDescEn": "Active"
+      },
+      "crDeleteDate": null,
+      "crDeleteReasons": []
+    },
+    "crActivities": {
+      "fullActivitiesText": null,
+      "activitiesType": {
+        "activitiesTypeID": "2",
+        "activitiesTypeDescriptionAr": "Isic",
+        "activitiesTypeDescriptionEn": "Isic"
+      },
+      "activityList": [
+        {
+          "activityID": "471121",
+          "activityDescriptionAr": "الأسواق المركزية للمواد الغذائية والاستهلاكية",
+          "activityDescriptionEn": "Supermarkets for food and consumer goods",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "472111",
+          "activityDescriptionAr": "البيع بالتجزئة للفواكه والخضروات الطازجة والمحفوظة",
+          "activityDescriptionEn": "Retail sale of fresh or preserved fruit and vegetables",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "492111",
+          "activityDescriptionAr": "النقل البري للركاب بواسطة المترو الأرضي",
+          "activityDescriptionEn": "Charters, excursions and other occasional coach services",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "492281",
+          "activityDescriptionAr": "النقل الدولي للركاب",
+          "activityDescriptionEn": "International Passenger Transport",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "492282",
+          "activityDescriptionAr": "نقل الركاب بالحافلات بين المدن                  ",
+          "activityDescriptionEn": "Interurban passengers transport by buses",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "492300",
+          "activityDescriptionAr": "النقل الثقيل للبضائع",
+          "activityDescriptionEn": "Heavy Goods Transport",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "492302",
+          "activityDescriptionAr": "نقل البضائع والمعدات النقل الثقيل",
+          "activityDescriptionEn": "Heavy haulage",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "492311",
+          "activityDescriptionAr": "النقل الخفيف للبضائع",
+          "activityDescriptionEn": "Light Goods Transport",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "512001",
+          "activityDescriptionAr": "النقل الجوي للبضائع المحدد بمواعيد",
+          "activityDescriptionEn": "Transport freight by air over regular routes and on regular schedules",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "521011",
+          "activityDescriptionAr": "تشغيل مرافق التخزين لجميع أنواع البضائع باستثناء المواد الغذائية",
+          "activityDescriptionEn": "Operation of storage facilities for all types of goods except food",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "521012",
+          "activityDescriptionAr": "خدمات شحن وتفريق السلع بصفة عامة",
+          "activityDescriptionEn": "Loading and unloading of goods",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "521014",
+          "activityDescriptionAr": "خدمات مناولة الحاويات",
+          "activityDescriptionEn": "Container handling services",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "521021",
+          "activityDescriptionAr": "مخازن المواد الغذائية المبردة",
+          "activityDescriptionEn": "Refrigerated food stores",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "522105",
+          "activityDescriptionAr": "سحب وقطر المركبات",
+          "activityDescriptionEn": "Vehicle Towing and Recovery",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "522111",
+          "activityDescriptionAr": "تشغيل مواقف الشاحنات",
+          "activityDescriptionEn": "Truck parking yards operation",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "522321",
+          "activityDescriptionAr": "أنشطة التعامل مع الركاب في المطارات",
+          "activityDescriptionEn": "Passengers handling activities at airports",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "522405",
+          "activityDescriptionAr": "الوساطة الإلكترونية في نقل البضائع",
+          "activityDescriptionEn": "Electronic brokerage services for freight transport",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        }
+      ]
+    },
+    "entityAddress": {
+      "addressType": {
+        "addressTypeID": "1",
+        "addressTypeDescriptionAr": "عنوان وطني",
+        "addressTypeDescriptionEn": "National Address"
+      },
+      "nationalAddress": {
+        "city": {
+          "cityId": "3",
+          "cityNameAr": "الدمام",
+          "cityNameEn": "Dammam"
+        },
+        "district": {
+          "districtId": "10100003139",
+          "districtNameAr": "حي الأمل",
+          "districtNameEn": "Al Amal Dist."
+        },
+        "streetNameAr": "الروحاء",
+        "streetNameEn": "Al Rawha St",
+        "buildingNo": "3013",
+        "unitNo": "1",
+        "postalCode": "32311",
+        "additionalNo": "7727"
+      },
+      "fullAddress": null
+    },
+    "capitalDetails": {
+      "contributionCapitalDetails": {
+        "capitalType": {
+          "capitalTypeID": 1,
+          "capitalTypeDescriptionAr": "نقدي",
+          "capitalTypeDescriptionEn": "Cash"
+        },
+        "cashCapital": 500000,
+        "inkindCapital": 0,
+        "totalCashContribution": 100,
+        "totalInkindContribution": 0,
+        "contributionValue": 5000
+      },
+      "stockCapitalDetails": null,
+      "stockList": []
+    },
+    "contactInformation": {
+      "phoneNo": "0112339426",
+      "mobileNo": "00966591589754",
+      "email": "algoufi.ha@gmail.com",
+      "websiteURL": null
+    },
+    "mangmentInformation": {
+      "managementStructure": {
+        "managementStructureID": 1,
+        "managementStructureDescriptionAr": "مدير",
+        "managementStructureDescriptionEn": "Manger"
+      },
+      "managerList": [
+        {
+          "managerRef": "-",
+          "identifierTypeId": 1,
+          "identifierNumber": "-",
+          "nationalityId": 113,
+          "isLicensed": false,
+          "managerType": {
+            "managerTypeID": 1,
+            "managerTypeDescriptionAr": "فرد سعودي",
+            "managerTypeDescriptionEn": "Citizen"
+          },
+          "personInfo": {
+            "identifierNo": "-",
+            "titleAr": null,
+            "titleEn": null,
+            "firstNameAr": "طلال",
+            "fatherNameAr": "حسين",
+            "grandFatherNameAr": "تركي",
+            "familyNameAr": "القوفي",
+            "firstNameEn": "TALAL",
+            "fatherNameEn": "HUSSAIN",
+            "grandFatherNameEn": "TURKI",
+            "familyNameEn": "ALGOUFI",
+            "identifierType": {
+              "identifierTypeID": 1,
+              "identifierTypeDescAr": "هوية وطنية",
+              "identifierTypeDescEn": "National ID"
+            },
+            "nationality": {
+              "nationalityID": 113,
+              "nationalityDescriptionAr": "السعودية",
+              "nationalityDescriptionEn": "Saudi Arabia",
+              "isSaudi": true,
+              "isGulf": true
+            }
+          },
+          "managerPositionList": []
+        }
+      ]
+    },
+    "liquidatorList": []
+  },
+  "error": null
+}

@@ -1,0 +1,507 @@
+{
+  "data": {
+    "crInformation": {
+      "isRestricted": false,
+      "crNationalNumber": "7052960338",
+      "crNumber": null,
+      "encryptedCrNumber": null,
+      "ownerNameAr": null,
+      "ownerNameEn": null,
+      "ownerIdentifierNumber": null,
+      "ownerIdentifierTypeNameAr": null,
+      "ownerIdentifierTypeNameEn": null,
+      "versionNo": 4,
+      "entityFullNameAr": "شركة ركن غرس المحدوده",
+      "entityFullNameEn": "rukn ghars almahduhah Company",
+      "capital": 100000,
+      "companyDuration": 0,
+      "isMain": true,
+      "mainCRNationalNumber": null,
+      "mainCRNumber": null,
+      "isLicenseBased": false,
+      "inLiquidationProcess": false,
+      "hasEcommerce": false,
+      "isListed": false,
+      "entityNameLang": {
+        "entityNameLangID": 1,
+        "entityNameLangDescAr": "اللغة العربية",
+        "entityNameLangDescEn": "Arabic Language"
+      },
+      "entityType": {
+        "entityTypeID": 1,
+        "entityTypeDescAr": "شركة",
+        "entityTypeDescEn": "Company"
+      },
+      "capitalCurrency": {
+        "capitalCurrencyID": 1,
+        "capitalCurrencyDescAr": "ريال سعودي",
+        "capitalCurrencyDescEn": "Saudi Riyal"
+      },
+      "companyForm": {
+        "companyFormID": 1,
+        "companyFormDescriptionAr": "ذات مسؤولية محدودة",
+        "companyFormDescriptionEn": "Limited liability company"
+      },
+      "companyCharacterList": [
+        {
+          "companyCharacterID": 1,
+          "companyCharacterDescriptionAr": "شخص واحد",
+          "companyCharacterDescriptionEn": "One person"
+        }
+      ],
+      "partnersNationality": {
+        "partnersNationalityID": 1,
+        "partnersNationalityDescAr": "سعودية",
+        "partnersNationalityDescEn": "Saudi"
+      },
+      "lastModificationDate": {
+        "lastModificationDateGregorian": "2026-06-11",
+        "lastModificationDateHijri": "25-12-1447"
+      },
+      "crIssueDate": {
+        "crIssueDateGregorian": "2025-12-14",
+        "crIssueDateHijri": "23-06-1447"
+      },
+      "crConfirmDate": {
+        "crConfirmDateGregorian": "2026-12-13",
+        "crConfirmDateHijri": "04-07-1448"
+      },
+      "crStatus": {
+        "crStatusID": 1,
+        "crStatusDescAr": "نشط",
+        "crStatusDescEn": "Active"
+      },
+      "crDeleteDate": null,
+      "crDeleteReasons": []
+    },
+    "crActivities": {
+      "fullActivitiesText": null,
+      "activitiesType": {
+        "activitiesTypeID": "2",
+        "activitiesTypeDescriptionAr": "Isic",
+        "activitiesTypeDescriptionEn": "Isic"
+      },
+      "activityList": [
+        {
+          "activityID": "410010",
+          "activityDescriptionAr": "الإنشاءات العامة للمباني السكنية",
+          "activityDescriptionEn": "Construction of all types of residential buildings",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "410021",
+          "activityDescriptionAr": "الانشاءات العامة للمباني غير السكنية (مثل المدارس والمستشفيات والفنادق ....الخ)",
+          "activityDescriptionEn": "General construction of non residential buildings such as schools hospitals hotels etc",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "410030",
+          "activityDescriptionAr": "إنشاءات المباني الجاهزة في المواقع",
+          "activityDescriptionEn": "Erection of prefabricated constructions on the site",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "410040",
+          "activityDescriptionAr": "ترميمات المباني السكنية والغير سكنية",
+          "activityDescriptionEn": "remodeling or renovating existing residential and non residential structures",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "429050",
+          "activityDescriptionAr": "تنظيف الممرات المائية",
+          "activityDescriptionEn": "Dredging of waterways",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "429071",
+          "activityDescriptionAr": "الانشاءات العامة الرياضية وتشمل الملاعب",
+          "activityDescriptionEn": "Public sports structures including play grounds",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "431210",
+          "activityDescriptionAr": "اعداد وتجهيز المواقع من الحفر والتسوية",
+          "activityDescriptionEn": "Drilling and earth moving for site preparation purposes",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432111",
+          "activityDescriptionAr": "تمديد الاسلاك الكهربائية",
+          "activityDescriptionEn": "Electrical wiring",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432113",
+          "activityDescriptionAr": "تمديدات  الشبكات",
+          "activityDescriptionEn": "Network wiring",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432121",
+          "activityDescriptionAr": "تركيب وتمديد شبكات التلفزيون والستلايت",
+          "activityDescriptionEn": "Installation of satellite dishes",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432122",
+          "activityDescriptionAr": "تركيب وتمديد شبكات الكمبيوتر والاتصالات",
+          "activityDescriptionEn": "Installation of computer network and cable television wiring",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432131",
+          "activityDescriptionAr": "تركيب انظمة الاضاءة",
+          "activityDescriptionEn": "Installation of lighting systems",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432132",
+          "activityDescriptionAr": "تركيب وصيانة أجهزة ومعدات الإنذار من الحريق",
+          "activityDescriptionEn": "Installation and maintenance of fire alarms devices and equipment",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432230",
+          "activityDescriptionAr": "تركيب الادوات الصحية وصيانتها واصلاحها",
+          "activityDescriptionEn": "Installation maintenance and repair of plumbing and sanitary equipment",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432240",
+          "activityDescriptionAr": "تركيب انظمة التبريد وتكييف الهواء وصيانتها واصلاحها",
+          "activityDescriptionEn": "Installation, maintenance and repair of refrigeration or air-conditioning equipment",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432251",
+          "activityDescriptionAr": "تمديدات انابيب الغاز وصيانتها واصلاحها",
+          "activityDescriptionEn": "Installation, maintenance and repair of gas fittings",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432252",
+          "activityDescriptionAr": "تمديدات انابيب البخار وصيانتها واصلاحها",
+          "activityDescriptionEn": "Installation, maintenance and repair of steam piping",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432253",
+          "activityDescriptionAr": "تمديدات انابيب الحريق وصيانتها واصلاحها",
+          "activityDescriptionEn": "Installation, maintenance and repair of fire sprinkler systems",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432920",
+          "activityDescriptionAr": "تركيب وإصلاح وصيانة الابواب الاوتوماتيكية",
+          "activityDescriptionEn": "Installation, repair and maintenance of automated and revolving doors",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432940",
+          "activityDescriptionAr": "تركيب وإصلاح وصيانة انظمة التنظيف المركزية",
+          "activityDescriptionEn": "Installation, repair and maintenance of vacuum cleaning systems",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432950",
+          "activityDescriptionAr": "تركيب وإصلاح وصيانة أنظمة العوازل الحرارية والمائية",
+          "activityDescriptionEn": "Installation, repair and maintenance of thermal, sound or vibration insulation",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432961",
+          "activityDescriptionAr": "تركيب وصيانة أجهزة الحماية المدنية من الأليات والمعدات الثقيلة الخاصة للتدخل في حوادث انهيارات المباني والزلازل ومعدات ووسائل الوقاية الفردية",
+          "activityDescriptionEn": "Installation and repair of civil protection devices such as heavy equipment used to control earth quicks and buildings collapse and ways of individual",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "432972",
+          "activityDescriptionAr": "تركيب وصيانة أنظمة الرفوف والتخزين",
+          "activityDescriptionEn": "Installing and Maintaining Storage and shelves Solutions",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433010",
+          "activityDescriptionAr": "تشطيب المباني",
+          "activityDescriptionEn": "Building finishing",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433021",
+          "activityDescriptionAr": "تركيب الابواب والشبابيك وإطارات الابواب  الشرشوب  والدربزينات والسلالم والمطابخ  الخشبية",
+          "activityDescriptionEn": "Installation of doors (except automated and revolving), windows, door and window frames, fitted kitchens, staircases of wood",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433022",
+          "activityDescriptionAr": "تركيب الابواب والشبابيك وإطارات الابواب  الشرشوب  والدربزينات والسلالم والمطابخ الالمونيوم",
+          "activityDescriptionEn": "Installation of doors (except automated and revolving), windows, door and window frames, fitted kitchens, staircases of aluminum",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433023",
+          "activityDescriptionAr": "تركيب الابواب والشبابيك وإطارات الابواب  الشرشوب  والدربزينات والسلالم والمطابخ  المعدنية",
+          "activityDescriptionEn": "Installation of doors (except automated and revolving), windows, door and window frames, fitted kitchens, staircases of steel",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433024",
+          "activityDescriptionAr": "تركيب المظلات والسواتر",
+          "activityDescriptionEn": "Installation of umbrellas and a fences",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433030",
+          "activityDescriptionAr": "تركيب الاسقف الداخلية والحواجز وتلبيس الجدران بالأخشاب",
+          "activityDescriptionEn": "Interior completion such as ceilings, wooden wall coverings, movable partitions, etc.",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433041",
+          "activityDescriptionAr": "تركيب السيراميك والكاشي",
+          "activityDescriptionEn": "Installation of ceramic",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433042",
+          "activityDescriptionAr": "تركيب الرخام",
+          "activityDescriptionEn": "Installation of marble",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433045",
+          "activityDescriptionAr": "جلي وتلميع البلاط والرخام",
+          "activityDescriptionEn": "Clean and polish tiles and marble",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433051",
+          "activityDescriptionAr": "تغطية الارضيات خشب الباركيه",
+          "activityDescriptionEn": "Parquet and other wooden floor coverings",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433052",
+          "activityDescriptionAr": "تغطية الارضيات بالمطاط والمشمع والبلاستيك",
+          "activityDescriptionEn": "Carpets and linoleum floor coverings, including of rubber or plastic",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433061",
+          "activityDescriptionAr": "أعمال وتركيب الديكورات المختلفة",
+          "activityDescriptionEn": "Works and installation of various decorations",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433072",
+          "activityDescriptionAr": "أعمال الدهانات والطلاء للمباني الداخلية والخارجية",
+          "activityDescriptionEn": "Interior and exterior painting of buildings",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433073",
+          "activityDescriptionAr": "أعمال الدهانات والطلاء  لهياكل الهندسة الحديثة",
+          "activityDescriptionEn": "Painting of civil engineering structures",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433092",
+          "activityDescriptionAr": "التركيبات الداخلية للمحلات والمباني المتحركة والقوارب",
+          "activityDescriptionEn": "Interior installation of shops, mobile homes, boats etc.",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "433093",
+          "activityDescriptionAr": "تركيب الأثاث",
+          "activityDescriptionEn": "Installation of furniture",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "439012",
+          "activityDescriptionAr": "أعمال تركيب الصخور",
+          "activityDescriptionEn": "Stone setting",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "439020",
+          "activityDescriptionAr": "أعمال تركيب السقالات",
+          "activityDescriptionEn": "Scaffolds erecting",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "439030",
+          "activityDescriptionAr": "إنشاء حمامات السباحة",
+          "activityDescriptionEn": "Construction of outdoor swimming pools",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "439061",
+          "activityDescriptionAr": "تركيب وصيانة الوحدات المسبقة الشد لإجهادات الخرسانة",
+          "activityDescriptionEn": "Installation and maintenance of pre-stressed concrete units",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "463011",
+          "activityDescriptionAr": "البيع بالجملة للفواكه",
+          "activityDescriptionEn": "Wholesale of fruit",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "463012",
+          "activityDescriptionAr": "البيع بالجملة للخضراوات",
+          "activityDescriptionEn": "Wholesale of vegetables",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        },
+        {
+          "activityID": "492300",
+          "activityDescriptionAr": "النقل البري للبضائع",
+          "activityDescriptionEn": "Freight transport by road",
+          "isPreLicenseIssued": false,
+          "isPostLicenseIssued": false
+        }
+      ]
+    },
+    "entityAddress": {
+      "addressType": {
+        "addressTypeID": "1",
+        "addressTypeDescriptionAr": "عنوان وطني",
+        "addressTypeDescriptionEn": "National Address"
+      },
+      "nationalAddress": {
+        "city": {
+          "cityId": "3",
+          "cityNameAr": "الدمام",
+          "cityNameEn": "Dammam"
+        },
+        "district": {
+          "districtId": "10100003139",
+          "districtNameAr": "حي الأمل",
+          "districtNameEn": "Al Amal Dist."
+        },
+        "streetNameAr": "الروحاء",
+        "streetNameEn": "Al Rawha St",
+        "buildingNo": "3013",
+        "unitNo": "1",
+        "postalCode": "32311",
+        "additionalNo": "7727"
+      },
+      "fullAddress": null
+    },
+    "capitalDetails": {
+      "contributionCapitalDetails": {
+        "capitalType": {
+          "capitalTypeID": 1,
+          "capitalTypeDescriptionAr": "نقدي",
+          "capitalTypeDescriptionEn": "Cash"
+        },
+        "cashCapital": 100000,
+        "inkindCapital": 0,
+        "totalCashContribution": 1,
+        "totalInkindContribution": 0,
+        "contributionValue": 100000
+      },
+      "stockCapitalDetails": null,
+      "stockList": []
+    },
+    "contactInformation": {
+      "phoneNo": "0126799638",
+      "mobileNo": "00966532383795",
+      "email": "Tfalgoufi@gmail.com",
+      "websiteURL": null
+    },
+    "mangmentInformation": {
+      "managementStructure": {
+        "managementStructureID": 1,
+        "managementStructureDescriptionAr": "مدير",
+        "managementStructureDescriptionEn": "Manger"
+      },
+      "managerList": [
+        {
+          "managerRef": "-",
+          "identifierTypeId": 1,
+          "identifierNumber": "-",
+          "nationalityId": 113,
+          "isLicensed": false,
+          "managerType": {
+            "managerTypeID": 1,
+            "managerTypeDescriptionAr": "فرد سعودي",
+            "managerTypeDescriptionEn": "Citizen"
+          },
+          "personInfo": {
+            "identifierNo": "-",
+            "titleAr": null,
+            "titleEn": null,
+            "firstNameAr": "طلال",
+            "fatherNameAr": "حسين",
+            "grandFatherNameAr": "تركي",
+            "familyNameAr": "القوفي",
+            "firstNameEn": "TALAL",
+            "fatherNameEn": "HUSSAIN",
+            "grandFatherNameEn": "TURKI",
+            "familyNameEn": "ALGOUFI",
+            "identifierType": {
+              "identifierTypeID": 1,
+              "identifierTypeDescAr": "هوية وطنية",
+              "identifierTypeDescEn": "National ID"
+            },
+            "nationality": {
+              "nationalityID": 113,
+              "nationalityDescriptionAr": "السعودية",
+              "nationalityDescriptionEn": "Saudi Arabia",
+              "isSaudi": true,
+              "isGulf": true
+            }
+          },
+          "managerPositionList": []
+        }
+      ]
+    },
+    "liquidatorList": []
+  },
+  "error": null
+}
