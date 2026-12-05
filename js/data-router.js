@@ -1,12 +1,5 @@
 (function () {
   var routes = {
-    "YBbOaTRUT5SuvKEkctoE+g==": "7014140366.json",
-    "Hif6vz0mUrzdt18YW0fOjQ==": "7028250558.json",
-    "Hif6vz0mUrzdt14YW0fOjQ==": "7028250558-4.json",
-    "WGMPRkDd+HuXsVhATk8A==": "7001636948.json",
-    "YBbOaTRUT5SukKgkctoE+h==": "7053845777.json",
-    "soIWxT+atI4Ut3QXoLJFbw==": "7017484846.json",
-    "0HOeafXR5sul3MCLgVFdTw==": "7006741974.json",
     "MEa1MsDwIzCiuB5uE8MPQ==": "7052960338.json",
     "KTfEcq+yEfvhUg0qaHz00Q==": "7011041758.json"
   };
